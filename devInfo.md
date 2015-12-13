@@ -5,5 +5,5 @@
 
 |Symbol|PC|Mac|
 |:-|:-|:-|
-|C|Ctrl||
+|C|Ctrl|a|
 
