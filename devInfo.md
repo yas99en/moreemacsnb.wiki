@@ -12,7 +12,7 @@
 
 # multi platform mapping
 
-|Symbol|PC|Mac|
-|:-|:-|:-|
+| Symbol | PC | Mac |
+|:---|:---|:---|
 |C|Ctrl|a|
 
