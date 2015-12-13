@@ -7,5 +7,11 @@
 
 | Symbol | PC | Mac |
 |:---|:---|:---|
-|C|Ctrl||
+|C|Ctrl|同左|
+|A|Alt|Option?|
+|S|Shift|同左|
+|M|Meta|Command|
+|D|Ctrl|Command|
+|O|Alt|Ctrl|
+
 
