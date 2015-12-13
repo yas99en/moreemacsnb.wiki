@@ -1,0 +1,2 @@
+http://wiki.netbeans.org/NetBeansDeveloperFAQ#Key_Bindings
+http://bits.netbeans.org/8.0/javadoc/org-openide-util/org/openide/util/Utilities.html#stringToKey(java.lang.String)
