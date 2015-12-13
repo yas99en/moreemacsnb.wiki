@@ -4,6 +4,6 @@
 # multi platform mapping
 
 |Symbol|PC|Mac|
-|-|-|-|
+|:-|:-|:-|
 |C|Ctrl||
 
