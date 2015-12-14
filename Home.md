@@ -1,4 +1,4 @@
 Welcome to the moreemacsnb wiki!
 
-* [[versioning]]
-* [[devInfo]]
+* [[dev-NetBeansKeybinding]]
+* [[dev-ProjectInfo]]
